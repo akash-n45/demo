@@ -1,1 +1,71 @@
-"this is kishore" 
+GitHub  
+Create new repo
+Expi5
+
+
+👇 Down 
+Create new file 
+Index.html
+Jenkins file
+Dockerfile 
+
+Open docker -> dockerhub
+Account settings
+Personal access tokens
+Generate new token 
+Token description ->Expei5
+Access permissions - Repo read and write 
+Generate 
+Copy the 2nd password
+
+
+Jenkins -> setting ->
+Manage Jenkins 
+Credentials 
+Add credentials 
+Username with password
+Next 
+Enter your doc_username
+Password: paste
+
+Id: dockerfile_credentials
+Description v dockerhub login
+Create
+
+
+Open GitHub -> copy url from the repository 
+
+Open Jenkins 
+New item 
+Expi5
+Pipeline 
+Ok
+
+Under pipeline select 
+Pipeline script from scm
+Under scm select git
+
+Paste url
+
+Branch to build change
+Master to main
+Save
+
+Go to dockerhub 
+Create repo name Expi5
+
+Copy username
+
+Open Jenkins file in GitHub
+
+Make changes 
+In pipeline code add username 
+
+Correct the dockerfile_credentials in 2 places
+
+Paste the URL in stages
+
+Commit changes
+
+
+Jenkins build now
